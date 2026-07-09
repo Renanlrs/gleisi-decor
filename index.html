@@ -2,6 +2,19 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gleisi Decor — Kit Pegue e Monte para Festas</title>
+<meta name="description" content="Gleisi Decor — locacao de kit pegue e monte para festas em Monte Mor e regiao. A decoracao dos seus sonhos, montavel, pratica e do seu jeitinho.">
+<meta property="og:title" content="Gleisi Decor — Kit Pegue e Monte para Festas">
+<meta property="og:description" content="A decoracao dos seus sonhos, montavel e do seu jeitinho. Monte Mor, Sumare, Hortolandia e regiao.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0710">
+</head>
+<body>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gleisi Decor — Kit Pegue e Monte para Festas em Monte Mor e Região</title>
 <meta name="description" content="Locação de kits pegue e monte para festas em Monte Mor, Sumaré, Hortolândia e Campinas. Você recebe a decoração completa e personalizada e monta do seu jeitinho — com praticidade e sem pagar o preço de um decorador.">
@@ -151,28 +164,33 @@
   .mini.m2 { bottom: 12%; right: -30px; animation-delay: -3s; }
   @keyframes bob { 0%,100%{ transform: translateY(0) } 50%{ transform: translateY(-12px) } }
 
-  /* ---- fadinha (sininho) voando ---- */
-  .fairy { position: absolute; top: 64px; left: 0; width: 86px; height: 92px; z-index: 6; pointer-events: none; will-change: transform;
-    background-image: var(--img-FAIRY); background-size: contain; background-repeat: no-repeat; background-position: center;
+  /* ---- fadinha (sininho) voando + viva ---- */
+  .fairy { position: absolute; top: 64px; left: 0; width: 88px; height: 94px; z-index: 6; pointer-events: none; will-change: transform;
+    animation: fairyFly 22s ease-in-out infinite; }
+  .fairy .fairy-in { position: absolute; inset: 0; background-image: var(--img-FAIRY); background-size: contain; background-repeat: no-repeat; background-position: center; transform-origin: 60% 65%;
     filter: drop-shadow(0 0 12px rgba(52,224,224,.6)) drop-shadow(0 8px 12px rgba(0,0,0,.4));
-    animation: fairyFly 22s ease-in-out infinite, fairyBob 2.6s ease-in-out infinite; }
-  @keyframes fairyBob { 0%,100% { margin-top: 0; } 50% { margin-top: -8px; } }
-  .fairy .spark { position: absolute; top: 46%; left: 6%; width: 5px; height: 5px; border-radius: 50%; background: #fff;
+    animation: fairyLife 1.25s ease-in-out infinite, fairyGlowF 2.4s ease-in-out infinite; }
+  .fairy .spark { position: absolute; top: 46%; left: 4%; width: 5px; height: 5px; border-radius: 50%; background: #fff;
     box-shadow: -11px 7px 0 -1px rgba(255,201,107,.9), -22px 15px 0 -1.5px rgba(52,224,224,.75), -32px 5px 0 -2px rgba(255,46,136,.6), -17px 24px 0 -2px rgba(255,255,255,.65), -40px 16px 0 -2.5px rgba(255,201,107,.5);
-    animation: sparkTwinkle .5s steps(2) infinite; }
-  @keyframes fairyGlow { to { box-shadow: 0 0 20px 5px rgba(255,215,140,1), 0 0 40px 14px rgba(255,46,136,.5); } }
-  @keyframes flutterL { from { transform: rotate(-22deg); } to { transform: rotate(-58deg) scaleX(.7); } }
-  @keyframes flutterR { from { transform: rotate(22deg); } to { transform: rotate(58deg) scaleX(.7); } }
+    animation: sparkTwinkle .45s steps(2) infinite; }
+  @keyframes fairyLife {
+    0%   { transform: translateY(0) rotate(-3deg) scaleX(1); }
+    25%  { transform: translateY(-5px) rotate(2deg) scaleX(.94); }
+    50%  { transform: translateY(-8px) rotate(4deg) scaleX(1.03); }
+    75%  { transform: translateY(-4px) rotate(1deg) scaleX(.96); }
+    100% { transform: translateY(0) rotate(-3deg) scaleX(1); }
+  }
+  @keyframes fairyGlowF { 0%,100% { filter: drop-shadow(0 0 9px rgba(52,224,224,.5)) drop-shadow(0 8px 12px rgba(0,0,0,.4)); } 50% { filter: drop-shadow(0 0 20px rgba(52,224,224,.9)) drop-shadow(0 0 30px rgba(255,201,107,.4)) drop-shadow(0 8px 12px rgba(0,0,0,.4)); } }
   @keyframes sparkTwinkle { to { opacity: .25; } }
   @keyframes fairyFly {
-    0%   { transform: translate(-6vw, 30px) rotate(4deg) scaleX(1); }
-    14%  { transform: translate(16vw, -18px) rotate(6deg) scaleX(1); }
-    30%  { transform: translate(38vw, 42px) rotate(-4deg) scaleX(1); }
-    45%  { transform: translate(56vw, -8px) rotate(5deg) scaleX(1); }
-    56%  { transform: translate(66vw, 70px) rotate(-3deg) scaleX(1); }
-    70%  { transform: translate(44vw, 150px) rotate(-6deg) scaleX(-1); }
-    86%  { transform: translate(18vw, 96px) rotate(4deg) scaleX(-1); }
-    100% { transform: translate(-6vw, 30px) rotate(4deg) scaleX(1); }
+    0%   { transform: translate(-6vw, 30px); }
+    14%  { transform: translate(16vw, -18px); }
+    30%  { transform: translate(38vw, 42px); }
+    45%  { transform: translate(56vw, -8px); }
+    56%  { transform: translate(66vw, 70px); }
+    70%  { transform: translate(44vw, 150px) scaleX(-1); }
+    86%  { transform: translate(18vw, 96px) scaleX(-1); }
+    100% { transform: translate(-6vw, 30px); }
   }
   @media (prefers-reduced-motion: reduce) { .fairy { display: none; } }
 
@@ -332,8 +350,14 @@
   .combo .cfairy { position: absolute; z-index: 5; top: 22px; right: 28px; width: 64px; height: 68px; pointer-events: none;
     background-image: var(--img-FAIRY); background-size: contain; background-repeat: no-repeat; background-position: center;
     filter: drop-shadow(0 0 10px rgba(52,224,224,.6)) drop-shadow(0 6px 10px rgba(0,0,0,.35));
-    animation: cfairyBob 4.5s ease-in-out infinite; }
-  @keyframes cfairyBob { 0%,100% { transform: translate(0,0) rotate(0); } 50% { transform: translate(-12px,16px) rotate(-5deg); } }
+    animation: cfairyBob 1.7s ease-in-out infinite, fairyGlowF 2.6s ease-in-out infinite; }
+  @keyframes cfairyBob {
+    0%   { transform: translate(0,0) rotate(-2deg) scaleX(1); }
+    25%  { transform: translate(-4px,-6px) rotate(2deg) scaleX(.95); }
+    50%  { transform: translate(-7px,-11px) rotate(4deg) scaleX(1.03); }
+    75%  { transform: translate(-3px,-5px) rotate(1deg) scaleX(.96); }
+    100% { transform: translate(0,0) rotate(-2deg) scaleX(1); }
+  }
   @media (prefers-reduced-motion: reduce) { .combo-gallery .cg-big::before, .combo .cfairy { animation: none; } .combo-gallery .cg-big::before { display: none; } }
 
   footer { border-top: 1px solid var(--panel-brd); padding: 54px 0 40px; background: rgba(255,255,255,.015); }
@@ -348,10 +372,10 @@
   .float-wa:hover { transform: translateY(-3px) scale(1.03); }
   .float-wa svg { width: 22px; height: 22px; }
 
-  @media (max-width: 900px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 38px; }
-    .hero-frame { aspect-ratio: 16/12; max-width: 480px; }
-    .mini.m1 { left: 4px; } .mini.m2 { right: 4px; }
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+    .hero-frame { aspect-ratio: 16/12; max-width: 520px; margin-inline: auto; }
+    .bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 170px; }
   }
   @media (max-width: 820px) {
     .steps, .value-grid, .quotes { grid-template-columns: 1fr; }
@@ -359,16 +383,52 @@
     .col-them { border-left: 0; border-top: 1px solid var(--panel-brd); }
     .parceria { grid-template-columns: 1fr; gap: 28px; }
     .p-gallery { min-height: 260px; }
-    .combo-grid { grid-template-columns: 1fr; gap: 30px; }
-    .combo-gallery { grid-auto-rows: 130px; }
-    .bento { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; }
+    .combo-grid { grid-template-columns: 1fr; gap: 28px; }
+    .combo-gallery { grid-auto-rows: 150px; }
     .float-wa .lbl { display: none; } .float-wa { padding: 15px; }
   }
-  @media (max-width: 520px) {
+  @media (max-width: 600px) {
+    .wrap { padding: 0 16px; }
+    section { padding: clamp(42px, 12vw, 62px) 0; }
+    .sec-head { margin-bottom: 30px; }
+    .sec-head p { font-size: 1rem; }
+    .hero { padding: 24px 0 28px; }
+    .brand-lockup { gap: 14px; margin-bottom: 20px; }
+    .brand-lockup .seal { width: 80px; height: 80px; }
+    .brand-lockup .bt { font-size: clamp(1.7rem, 8.5vw, 2.2rem); }
+    .brand-lockup .bt small { font-size: .58rem; letter-spacing: .16em; margin-top: 6px; }
+    .badge { font-size: .64rem; letter-spacing: .06em; padding: 6px 11px; }
+    .hero h1 { font-size: clamp(2.05rem, 9.2vw, 2.9rem); }
+    .hero .sub { font-size: 1.02rem; margin: 16px 0 22px; max-width: none; }
+    .hero-cta { flex-direction: column; }
     .hero-cta .btn { width: 100%; justify-content: center; }
-    .bar .btn .lbl { display: none; }
-    .brand-lockup .seal { width: 62px; height: 62px; }
-    .mini { display: none; }
+    .hero-stats { gap: 18px; margin-top: 24px; }
+    .stat .n { font-size: 1.45rem; }
+    .hero-frame { aspect-ratio: 4/5; max-width: 100%; }
+    .fairy { width: 62px; height: 66px; top: 38px; }
+    h2 { font-size: clamp(1.7rem, 7.5vw, 2.3rem); }
+    .m-card { width: 140px; }
+    .bento { grid-auto-rows: 132px; gap: 10px; }
+    .cell .meta .t { font-size: .92rem; }
+    .step, .value, .cat, .quote { padding: 24px 20px; }
+    .quote p { font-size: 1.02rem; }
+    .combo { padding: 24px 18px; border-radius: 22px; }
+    .combo-2em1 { flex-direction: column; align-items: stretch; gap: 10px; }
+    .c-plus { text-align: center; }
+    .combo-gallery { grid-auto-rows: 118px; }
+    .combo .cfairy { width: 48px; height: 52px; top: 14px; right: 14px; }
+    .cta-inner { padding: 32px 20px; }
+    .cta-inner .btn { width: 100%; justify-content: center; font-size: 1rem; padding: 15px 20px; }
+    .p-cta { flex-direction: column; }
+    .p-cta .btn { width: 100%; justify-content: center; }
+    .faq-list summary { font-size: .98rem; }
+    .foot-bottom { flex-direction: column; }
+  }
+  @media (max-width: 380px) {
+    .brand-lockup .seal { width: 68px; height: 68px; }
+    .brand-lockup .bt { font-size: 1.55rem; }
+    .m-card { width: 122px; }
+    .hero h1 { font-size: 1.95rem; }
   }
 </style>
 </head>
@@ -379,7 +439,7 @@
 
 <!-- ===================== HERO ===================== -->
 <section class="hero">
-  <div class="fairy" aria-hidden="true"><span class="spark"></span></div>
+  <div class="fairy" aria-hidden="true"><div class="fairy-in"></div><span class="spark"></span></div>
   <div class="wrap">
     <div class="hero-grid">
       <div>
@@ -760,6 +820,9 @@
   var to; window.addEventListener('resize', function(){ clearTimeout(to); to=setTimeout(init,200); });
 })();
 </script>
+
+</body>
+</html>
 
 </body>
 </html>
